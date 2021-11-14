@@ -18,7 +18,7 @@ Bone meal: Growing of plants, and extract fragile/soft material
 
 ### Note
 
-Please refer to [Recipes](https://www.notion.so/Recipes-d5b4c27b2db34fc98cf61f63072391b7).
+Please refer to [Recipes](https://github.com/SkysenB/AirextractWiki/wiki/Recipes).
 
 ### Progression
 
